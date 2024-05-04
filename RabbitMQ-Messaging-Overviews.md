@@ -1,0 +1,2 @@
+### Example
+You could think of the post office. Suppose, you want to deliver a a letter to someone. So you go to post office, you put the letter in the post office mailbox and some employee will pick up the letter and send it to the recipient. The idea here RabbitMQ acts as the entire post office. The difference is that, you might send a piece of paper but using RabbitMQ as your broker or message broker it sends binary data or binary information and we call that a message.<br>
