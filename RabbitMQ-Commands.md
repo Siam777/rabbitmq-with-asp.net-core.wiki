@@ -19,3 +19,8 @@
    rabbitmqctl add_user test 123456
    ```
    username: test password: 123456
+
+5. To set user tag type the following command<br>
+    ```
+    rabbitmq set_user_tags test administrator
+    ```
