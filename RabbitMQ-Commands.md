@@ -26,5 +26,5 @@
     ```
 6. To set up permissions(read, write) for user type the following command<br>
    ```
-   rabbitmqctl set_permissions -p / test ".*".*".*"
+   rabbitmqctl set_permissions -p / test ".*" ".*" ".*"
    ```
